@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact for Video or App</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f2f5;
+        }
+        .contact-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 400px;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .telegram-btn {
+            display: inline-block;
+            background-color: #0088cc;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+        .telegram-btn:hover {
+            background-color: #0077b5;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-card">
+        <h2>যোগাযোগ করুন</h2>
+        <p>ভিডিও বা অ্যাপ নিতে যোগাযোগ করুন টেলিগ্ৰামে</p>
+        <a href="https://t.me/sstraber" class="telegram-btn" target="_blank">
+            Telegram: @online2921919
+        </a>
+    </div>
+
+</body>
+</html>
